@@ -1,0 +1,59 @@
+# Python虚拟环境
+venv/
+env/
+*.venv/
+*.env/
+
+# 字节码文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 数据文件（原始数据可酌情保留，处理后数据和大文件需忽略）
+data/raw/*.csv.bak  # 原始数据备份
+data/processed/     # 处理后的数据（可通过脚本生成，无需版本控制）
+*.csv.gz
+*.xlsx
+*.jsonl
+
+# 模型输出文件（大文件，可通过训练生成）
+models/saved/       # 训练好的模型（.pkl文件）
+models/evaluation/*.png  # 可视化图表
+churn_risk_scores.csv    # 流失评分结果
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+.DS_Store           # macOS系统临时文件
+Thumbs.db           # Windows系统临时文件
+*.swp               # Vim临时文件
+*.swo
+
+# 环境配置文件（含敏感信息）
+.env
+.env.local
+config.ini
+*.private
+
+# IDE配置文件
+.idea/              # PyCharm
+.vscode/            # VS Code
+*.sublime-*         # Sublime Text
+*.project           # Eclipse
+*.pydevproject
+
+# 测试文件
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 打包文件
+dist/
+build/
+*.egg-info/
+*.whl
+
+# Jupyter Notebook缓存
+.ipynb_checkpoints/
